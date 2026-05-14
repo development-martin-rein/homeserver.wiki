@@ -1,5 +1,3 @@
-# Kubernetes :: Informationen
-
 Dieses Dokument enthält wichtige Befehle, um Informationen über ein Kubernetes-Cluster, seine Ressourcen, Zustände und Rollouts abzufragen.
 
 ---
