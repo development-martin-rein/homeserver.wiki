@@ -2,7 +2,7 @@ Dieses Dokument enthält wichtige Flux-Befehle für ein Kubernetes-GitOps-Setup.
 
 ---
 
-## 15. Flux-Befehle für GitOps
+## Flux-Befehle für GitOps
 
 ### Flux-Kustomizations anzeigen
 
