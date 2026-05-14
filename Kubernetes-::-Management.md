@@ -1,5 +1,3 @@
-# Kubernetes :: Management
-
 Dieses Dokument enthält wichtige Befehle zum Verwalten, Anwenden, Aktualisieren, Löschen und Organisieren von Kubernetes-Ressourcen.
 
 ---
