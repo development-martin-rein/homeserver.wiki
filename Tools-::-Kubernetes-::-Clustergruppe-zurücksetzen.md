@@ -1,5 +1,3 @@
-# Kubernetes :: Clustergruppe zurücksetzen
-
 Diese Anleitung beschreibt, wie eine über Flux verwaltete Clustergruppe beziehungsweise Anwendungsgruppe zurückgesetzt werden kann.  
 Das Beispiel basiert auf der Staging-Umgebung von Nextcloud mit MariaDB.
 
