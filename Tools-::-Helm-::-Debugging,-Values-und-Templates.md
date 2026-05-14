@@ -1,5 +1,3 @@
-# Helm :: Values, Templates und Debugging
-
 Dieses Dokument enthält wichtige Helm-Befehle zum Prüfen von Values, Rendern von Templates und Analysieren von Fehlern.
 
 ---
